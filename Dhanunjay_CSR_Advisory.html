@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dhanunjay CSR Advisory | AI-Powered CSR & Social Impact Consultancy</title>
+<meta name="claude:search" content="Website for Dhanunjay CSR Advisory, a Hyderabad consultancy offering CSR research, project proposals, NGO coordination, monitoring and reporting. Single-page business site with a sprout-and-bars logo, services, why choose us, how AI is used, process, a sample proposed project, founder profile and contact section with an enquiry form and WhatsApp. Teal and saffron colours. Similar to a small consulting firm landing page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f7faf9;--surface:#fff;--ink:#12302f;--muted:#4d6665;--teal:#0f766e;--teal2:#14b8a6;--saffron:#f59e0b;--line:#d8e6e3;--hero:linear-gradient(135deg,#0b4f4a,#0f766e 60%,#14b8a6);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1716;--surface:#122624;--ink:#e6f4f1;--muted:#9bb8b4;--line:#21403c;--hero:linear-gradient(135deg,#062826,#0b4f4a 60%,#0f766e)}}
+:root[data-theme="dark"]{--bg:#0b1716;--surface:#122624;--ink:#e6f4f1;--muted:#9bb8b4;--line:#21403c;--hero:linear-gradient(135deg,#062826,#0b4f4a 60%,#0f766e)}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;letter-spacing:.02em}
+.brand svg{width:36px;height:36px}
+.brand small{display:block;font-weight:500;font-size:10px;letter-spacing:.12em;color:var(--muted)}
+nav{display:flex;gap:18px;font-size:14px}
+nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--teal)}
+nav a.cta{background:var(--teal);color:#fff;padding:7px 14px;border-radius:8px;font-weight:600}nav a.cta:hover{color:#fff;opacity:.9}
+@media(max-width:640px){nav a:not(.cta){display:none}}
+.name{font-size:clamp(34px,6vw,56px);font-weight:800;letter-spacing:.18em;line-height:1;margin-bottom:12px}
+.name span{color:var(--saffron)}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;background:var(--saffron);color:#2a1a00;font-weight:700;text-decoration:none;padding:12px 18px;border-radius:99px;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.hero{background:var(--hero);color:#fff;padding:72px 0 80px}
+.hero .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:center}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero .logo-big{max-width:200px;margin:0 auto}}
+.tag{display:inline-block;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:99px;font-size:12px;letter-spacing:.1em}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.15;margin:16px 0}
+.hero p{font-size:18px;opacity:.92;max-width:520px}
+.btn{display:inline-block;margin:10px 10px 0 0;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:600}
+.btn.p{background:var(--saffron);color:#2a1a00}.btn.s{border:1px solid rgba(255,255,255,.6);color:#fff}
+.logo-big svg{width:100%;height:auto;filter:drop-shadow(0 12px 30px rgba(0,0,0,.3))}
+section{padding:64px 0}
+h2{font-size:28px;margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 32px;max-width:640px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card .n{color:var(--saffron);font-weight:800;font-size:14px;letter-spacing:.1em}
+.card h3{margin:6px 0;font-size:18px}.card p{margin:0;color:var(--muted);font-size:15px}
+.alt{background:var(--surface);border-block:1px solid var(--line)}
+.steps{counter-reset:s;display:grid;gap:12px}
+.step{display:flex;gap:14px;align-items:flex-start;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px}
+.step b.d{flex:none;background:var(--teal);color:#fff;border-radius:8px;padding:4px 10px;font-size:13px;white-space:nowrap}
+.step p{margin:2px 0 0;color:var(--muted);font-size:14px}
+.proj{background:var(--surface);border:2px dashed var(--teal2);border-radius:16px;padding:26px}
+.badge{background:var(--saffron);color:#2a1a00;font-size:11px;font-weight:700;padding:3px 10px;border-radius:99px;letter-spacing:.08em}
+.proj ul{margin:8px 0 0;padding-left:20px;color:var(--muted)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:700px){.cols{grid-template-columns:1fr}}
+.note{border-left:4px solid var(--saffron);background:var(--bg);padding:14px 18px;border-radius:8px;color:var(--muted);font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px}th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-size:12px;letter-spacing:.06em}.r{text-align:right}
+footer{background:#0b2f2c;color:#cfe5e1;padding:40px 0;font-size:14px}
+footer a{color:var(--saffron)}
+.enq{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:24px}
+.enq h3{margin:0 0 14px;font-size:18px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fields label{display:grid;gap:4px;font-size:14px;font-weight:600}
+.fields .full{grid-column:1/-1}
+.fields input,.fields select,.fields textarea{font:inherit;font-weight:400;width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.enq button{font:inherit;font-weight:600;border:0;cursor:pointer}
+@media(max-width:600px){.fields{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#0b4f4a"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#fcd34d"/></linearGradient>
+<symbol id="logo" viewBox="0 0 120 120">
+<rect x="4" y="4" width="112" height="112" rx="34" fill="url(#g1)"/>
+<rect x="4" y="4" width="112" height="112" rx="34" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2"/>
+<path d="M32 26 H58 A34 34 0 0 1 58 94 H32 Z" fill="none" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
+<rect x="46" y="70" width="9" height="14" rx="2.5" fill="#fff"/>
+<rect x="59" y="60" width="9" height="24" rx="2.5" fill="#fff"/>
+<rect x="72" y="50" width="9" height="34" rx="2.5" fill="#fff"/>
+<path d="M76 44 C69 38 69 30 77 26 C84 31 84 39 76 44Z" fill="url(#g2)"/>
+<path d="M76 44 V36" stroke="#0b4f4a" stroke-width="1.5" stroke-linecap="round"/>
+</symbol>
+</defs>
+</svg>
+
+<header><div class="wrap">
+<a class="brand" href="#top"><svg><use href="#logo"/></svg><span>DHANUNJAY<small>CSR ADVISORY · AI-POWERED SOCIAL IMPACT</small></span></a>
+<nav><a href="#services">Services</a><a href="#process">How we work</a><a href="#sample">Sample project</a><a href="#founder">Founder</a><a class="cta" href="mailto:dhanunjaymailapalli65@gmail.com">Email us</a></nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<div>
+<div class="name">DHANUN<span>JAY</span></div>
+<span class="tag">CSR ADVISORY · HYDERABAD · INDIA</span>
+<h1>CSR Research. Project Planning. Social Impact Support.</h1>
+<p>We research corporate CSR priorities and social needs, prepare project proposals with budgets and implementation plans, and support coordination with NGOs and implementation partners.</p>
+<a class="btn p" href="#contact">Start a conversation</a><a class="btn s" href="#services">Our services</a>
+</div>
+<div class="logo-big"><svg viewBox="0 0 120 120" role="img" aria-label="Dhanunjay CSR Advisory logo"><use href="#logo"/></svg></div>
+</div></div>
+
+<section id="services"><div class="wrap">
+<h2>What we do</h2>
+<p class="sub">Five services, arranged in the order a CSR project moves: research, proposal, coordination, monitoring support and reporting.</p>
+<div class="grid">
+<div class="card"><span class="n">01</span><h3>CSR Research</h3><p>Research on corporate CSR priorities, community social needs and potential project opportunities.</p></div>
+<div class="card"><span class="n">02</span><h3>Project Proposal Development</h3><p>Proposals with clear objectives, activities, estimated budgets and implementation plans.</p></div>
+<div class="card"><span class="n">03</span><h3>NGO Identification &amp; Coordination Support</h3><p>Identifying suitable NGOs and supporting communication with their teams.</p></div>
+<div class="card"><span class="n">04</span><h3>Project Monitoring Support</h3><p>Desk-based tracking of activities, timelines and partner-reported results. We do not offer independent field monitoring.</p></div>
+<div class="card"><span class="n">05</span><h3>Reporting &amp; Documentation</h3><p>Progress reports, expenditure records and impact documentation.</p></div>
+</div></div></section>
+
+<section id="why"><div class="wrap">
+<h2>Why choose us</h2>
+<p class="sub">A new, founder-led consultancy built around careful work and personal attention.</p>
+<div class="grid">
+<div class="card"><h3>Affordable services</h3><p>Small, clearly defined assignments at fair prices.</p></div>
+<div class="card"><h3>Clear documentation</h3><p>Well-organised reports, budgets and records you can rely on.</p></div>
+<div class="card"><h3>Reliable research</h3><p>Sources checked and AI-assisted drafts verified by a person.</p></div>
+<div class="card"><h3>Founder-led support</h3><p>You work directly with the founder on every assignment.</p></div>
+</div>
+<div class="note" style="margin-top:20px"><strong>How we use AI:</strong> AI tools help us speed up first-draft research, summarise public reports and structure documents. Every figure, source and recommendation is reviewed and verified by the founder before it reaches you.</div>
+</div></section>
+
+<section class="alt" id="process"><div class="wrap">
+<h2>How we work</h2>
+<p class="sub">A simple, transparent path from first call to final report.</p>
+<div class="steps">
+<div class="step"><b class="d">1 · Understand</b><div><strong>Listen &amp; research</strong><p>We study your goals, focus areas and the needs on the ground.</p></div></div>
+<div class="step"><b class="d">2 · Research &amp; Plan</b><div><strong>Proposal &amp; budget</strong><p>A clear plan, timeline and budget your team can review.</p></div></div>
+<div class="step"><b class="d">3 · Coordinate</b><div><strong>Partners &amp; teams</strong><p>We connect with suitable NGOs and implementation partners.</p></div></div>
+<div class="step"><b class="d">4 · Report</b><div><strong>Document &amp; report</strong><p>Progress reports, expenditure records and impact documentation based on information from partners.</p></div></div>
+</div></div></section>
+
+<section id="sample"><div class="wrap">
+<h2>Sample portfolio project</h2>
+<p class="sub">An illustration of the kind of work we prepare.</p>
+<div class="proj">
+<span class="badge">PROPOSED PROJECT · NOT YET IMPLEMENTED</span>
+<h3 style="margin:12px 0 4px">Digital Education for Rural Government Schools</h3>
+<p style="margin:0;color:var(--muted)">Objective: improve digital learning facilities in five rural government schools.</p>
+<div class="cols" style="margin-top:16px">
+<div><strong>Activities</strong><ul><li>Identify the needs of five schools</li><li>Assess computer and internet availability</li><li>Prepare a project budget</li><li>Identify implementation partners</li><li>Develop a monitoring plan</li></ul></div>
+<div><strong>Deliverables</strong><ul><li>School needs assessment</li><li>Project proposal</li><li>Budget spreadsheet</li><li>90-day implementation schedule</li><li>Monitoring and reporting format</li></ul></div>
+</div></div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2>Our working model</h2>
+<p class="sub">Transparency builds trust with companies and NGOs.</p>
+<div class="note">Dhanunjay CSR Advisory is a <strong>consultancy</strong>: research, planning, reporting, monitoring and advisory services. We work alongside established CSR implementing agencies and do not act as an implementing agency ourselves. We work with established NGOs and implementation partners who carry out projects on the ground.</div>
+</div></section>
+
+<section id="founder"><div class="wrap">
+<h2>Meet the founder</h2>
+<p class="sub">Honest, hands-on and just getting started.</p>
+<div class="card" style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">
+<svg viewBox="0 0 120 120" style="width:72px;height:72px;flex:none" aria-hidden="true"><use href="#logo"/></svg>
+<div style="flex:1;min-width:240px"><h3 style="margin:0">Dhanunjay Mailapalli</h3><p style="margin-top:6px">Founder. I hold an MA in Public Administration and have a strong interest in public policy, CSR and social development. I am building this practice step by step, starting with research, proposal and documentation assignments. Dhanunjay CSR Advisory is a new, founder-led consultancy, so you work directly with the person doing your research and documentation.</p></div>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Let’s talk</h2>
+<p class="sub">Tell us about your CSR focus area and we’ll suggest a small, clearly defined first assignment.</p>
+<a class="btn p" style="margin:0 0 24px" href="mailto:dhanunjaymailapalli65@gmail.com?subject=CSR%20Advisory%20Enquiry">✉ dhanunjaymailapalli65@gmail.com</a><a class="btn p" style="margin:0 0 24px;background:#25d366;color:#04230f" href="https://wa.me/919390000277?text=Hello%20Dhanunjay%20CSR%20Advisory%2C%20I%20would%20like%20to%20enquire%20about%20your%20services." target="_blank" rel="noopener">WhatsApp 9390000277</a>
+<form class="enq" id="enq">
+<h3>Enquiry details</h3>
+<div class="fields">
+<label>Your name *<input name="Name" autocomplete="name" required></label>
+<label>Organisation<input name="Organisation" autocomplete="organization"></label>
+<label>Phone *<input name="Phone" type="tel" autocomplete="tel" required></label>
+<label>Email<input name="Email" type="email" autocomplete="email"></label>
+<label>Focus area<select name="Focus area"><option>Education</option><option>Healthcare</option><option>Rural development</option><option>Other</option></select></label>
+<label>Service needed<select name="Service needed"><option>CSR research</option><option>Project proposal</option><option>NGO coordination support</option><option>Monitoring support</option><option>Reporting and documentation</option><option>Not sure yet</option></select></label>
+<label>Project location<input name="Location"></label>
+<label>Preferred timeline<input name="Timeline" placeholder="e.g. within 3 months"></label>
+<label class="full">Message<textarea name="Message" rows="4"></textarea></label>
+</div>
+<button type="button" class="btn p" data-via="wa" style="background:#25d366;color:#04230f">Send on WhatsApp</button>
+<button type="button" class="btn p" data-via="mail">Send by email</button>
+<p class="sub" style="margin:12px 0 0;font-size:13px">This opens WhatsApp or your email app with your details filled in. Press send there to reach us.</p>
+</form>
+<div class="grid">
+<div class="card"><h3>Founder</h3><p>Dhanunjay Mailapalli</p></div>
+<div class="card"><h3>Location</h3><p>Hyderabad, Telangana, India</p></div>
+<div class="card"><h3>Email</h3><p><a href="mailto:dhanunjaymailapalli65@gmail.com" style="word-break:break-all">dhanunjaymailapalli65@gmail.com</a></p></div>
+<div class="card"><h3>Phone &amp; WhatsApp</h3><p><a href="tel:+919390000277">+91 93900 00277</a></p></div>
+</div></div></section>
+</main>
+
+<footer><div class="wrap">
+<strong>DHANUNJAY CSR ADVISORY</strong> · AI-Powered CSR &amp; Social Impact Consultancy<br>
+Hyderabad, Telangana, India · © 2026 Dhanunjay CSR Advisory. All rights reserved.
+<br>Founder: Dhanunjay Mailapalli · <a href="tel:+919390000277">+91 93900 00277</a> · <a href="mailto:dhanunjaymailapalli65@gmail.com">dhanunjaymailapalli65@gmail.com</a>
+</div></footer>
+<a class="fab" href="mailto:dhanunjaymailapalli65@gmail.com?subject=CSR%20Advisory%20Enquiry">✉ Email us</a>
+<script>
+const f=document.getElementById('enq');
+f.addEventListener('submit',e=>e.preventDefault());
+f.querySelectorAll('[data-via]').forEach(b=>b.addEventListener('click',()=>{
+  if(!f.reportValidity())return;
+  const t='CSR Advisory Enquiry\n'+[...new FormData(f)].filter(x=>x[1].trim()).map(x=>x[0]+': '+x[1].trim()).join('\n');
+  if(b.dataset.via==='wa')window.open('https://wa.me/919390000277?text='+encodeURIComponent(t),'_blank','noopener');
+  else location.href='mailto:dhanunjaymailapalli65@gmail.com?subject=CSR%20Advisory%20Enquiry&body='+encodeURIComponent(t);
+}));
+</script>
+</body>
+</html>
